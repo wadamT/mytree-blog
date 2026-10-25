@@ -37,7 +37,7 @@ Karakeep ကို self host လုပ်ဖို့ဆိုရင်တော
 
 2. နောက် အသစ်လုပ်လိုက်တဲ့ folder ထဲမှာ Quadlet ရဲ့ .container file တွေလုပ်ပါမယ်။
 - `cd ~/.config/containers/systemd`
--  `touch {chrome,karakeep,meiliseaerch}.container`
+-  `touch {chrome,karakeep,meilisearch}.container`
 
 3. Text editor သုံးပြီး .container file တွေကို edit လုပ်ပါမယ်။
 
