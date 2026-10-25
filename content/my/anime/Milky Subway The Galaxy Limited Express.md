@@ -15,8 +15,7 @@ cover:
 
 မူရင်း ဂျပန်ဘာသာ အပါအဝင် နောက်ထပ်ဘာသာပေါင်း ၁၀ မျိုးနဲ့ dub လုပ်ထားပါတယ်။ Anime လောကမှာ နာမည်ရထားတဲ့ seiyuu တွေကလည်းပါဝင်ထားပါတယ်။ နာရီဝက် လောက်ပဲကြာပြီး YouTube မှာကြည့်လို့ရတာမလို့ indie animation စိတ်ဝင်စားရင် သွားကြည့်ပါလို့။
 
-အရင်တစ်ခါက ပြောဖူးတဲ့ animation ဆိုတာကတော့ Punch Punch Forever ပါ။
-- [[PUNCH PUNCH FOREVER]]
+အရင်တစ်ခါက ပြောဖူးတဲ့ animation ဆိုတာကတော့ [PUNCH PUNCH FOREVER](../punch-punch-forever/) ပါ။
 _____
 
 - ဒီ [website](https://milkygalacticuniverse.com/en/) ကနေသွားကြည့်ပါ။
