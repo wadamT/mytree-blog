@@ -1,4 +1,4 @@
-baseURL: "https://wadamt.github.io/mytree-blog"
+baseURL: "https://wadamt.github.io/mytree-blog/"
 languageLocale: my
 title: WadamT Blog
 theme: ["PaperMod"]
