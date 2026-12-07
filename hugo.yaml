@@ -3,7 +3,7 @@ languageLocale: my
 title: WadamT Blog
 theme: ["PaperMod"]
 enableEmoji: true
-DefaultContentLanguage: "my"
+defaultContentLanguage: "my"
 defaultContentLanguageInSubdir: false
 
 languages:
